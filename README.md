@@ -1,6 +1,10 @@
 # 6 December 2026 — World News in One Image
 
-make.fun bounty entry: https://make.fun/bounty/news-image-20261206
+[![make.fun](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/ch3423368-cell/makefun-news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/ch3423368-cell/makefun-news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
+
+make.fun bounty entry: [https://make.fun/bounty/news-image-20261206](https://make.fun/bounty/news-image-20261206)
 
 - Deadline: 2026-12-08 08:00 Beijing time
 - Total prize: $100 (USDC on Solana), 50 winners — 1st $20, 2nd $12,
